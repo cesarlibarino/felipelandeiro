@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Felipe Landeiro | Consultoria Nutricional de Alta Performance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            landeiro: {
+              bg: '#0c0d0e', /* Carbono Escuro */
+              card: '#141619', /* Aço Industrial */
+              brand: '#84cc16', /* Verde Alta Performance */
+              brandHover: '#65a30d',
+              lightText: '#f8fafc',
+              muted: '#94a3b8'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .reveal { opacity: 0; transform: translateY(40px); transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+    .reveal.active { opacity: 1; transform: translateY(0); }
+    .text-gradient { background: linear-gradient(to right, #84cc16, #a3e635); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  </style>
+</head>
+<body class="bg-landeiro-bg text-white font-sans antialiased selection:bg-landeiro-brand selection:text-landeiro-bg">
+
+  <header class="fixed top-0 w-full z-50 bg-landeiro-bg/90 backdrop-blur-md border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-6 sm:px-12 h-24 flex items-center justify-between">
+      <div class="text-xl sm:text-2xl font-extrabold uppercase tracking-tight">
+        Felipe Landeiro <span class="text-landeiro-brand text-xs sm:text-sm block font-semibold tracking-wider normal-case">Consultoria Nutricional ®</span>
+      </div>
+      <a href="https://api.whatsapp.com/send?phone=5571999913328&text=Ol%C3%A1,%20quero%20saber%20mais%20%20sobre%20a%20consulta" target="_blank" class="bg-landeiro-brand hover:bg-landeiro-brandHover text-landeiro-bg text-xs sm:text-sm font-bold uppercase px-6 py-3 rounded tracking-wider transition-all duration-300 transform hover:scale-105 active:scale-95">
+        Marcar Consulta
+      </a>
+    </div>
+  </header>
+
+  <section class="pt-40 pb-24 px-6 max-w-7xl mx-auto min-h-screen flex flex-col justify-center items-center">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center w-full mt-10 lg:mt-0">
+      
+      <div class="reveal active text-center lg:text-left order-2 lg:order-1">
+        <span class="inline-block bg-landeiro-brand/10 text-landeiro-brand border border-landeiro-brand/20 text-xs sm:text-sm font-bold uppercase tracking-widest px-5 py-2 rounded-full mb-8">
+          Da Reeducação Alimentar ao Esporte de Elite
+        </span>
+        
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold uppercase tracking-tighter leading-tight sm:leading-none mb-8">
+          Construa um físico <span class="text-gradient block lg:inline">de alta performance.</span>
+        </h1>
+        
+        <p class="text-gray-400 text-lg sm:text-xl mb-12 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+          Sem desculpas, sem fórmulas mágicas. Se você quer mudar de nível, precisa de uma estratégia nutricional blindada, desenhada especificamente para sustentar seu treino e <strong class="text-white font-semibold">destravar resultados reais</strong> no espelho.
+        </p>
+        
+        <div class="mb-8 lg:mb-0">
+          <a href="https://api.whatsapp.com/send?phone=5571999913328&text=Ol%C3%A1,%20quero%20saber%20mais%20%20sobre%20a%20consulta" target="_blank" class="inline-flex items-center justify-center w-full sm:w-auto gap-4 bg-landeiro-brand hover:bg-landeiro-brandHover text-landeiro-bg font-bold uppercase text-sm sm:text-base tracking-widest px-10 py-5 rounded shadow-2xl shadow-landeiro-brand/20 transition-all duration-300 transform hover:-translate-y-1">
+            <i data-lucide="zap" class="w-6 h-6"></i> Quero Mudar Meu Shape
+          </a>
+        </div>
+      </div>
+
+      <div class="reveal active flex justify-center lg:justify-end order-1 lg:order-2 mb-10 lg:mb-0">
+        <div class="relative inline-block">
+          <div class="absolute inset-0 bg-landeiro-brand/5 rounded-full blur-3xl pointer-events-none"></div>
+          <img 
+            src="felipe-landeiro.webp" 
+            alt="Felipe Landeiro - Nutricionista" 
+            class="relative mx-auto w-64 h-64 sm:w-80 sm:h-80 lg:w-[450px] lg:h-[450px] rounded-full object-cover border-4 border-landeiro-brand/20 shadow-2xl shadow-landeiro-brand/10 transition-transform duration-500 hover:scale-105"
+          />
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="py-32 px-6 bg-[#090a0b] border-y border-white/5">
+    <div class="max-w-6xl mx-auto text-center">
+      <div class="reveal max-w-3xl mx-auto mb-20">
+        <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight mb-6">
+          O que está te impedindo de <span class="text-landeiro-brand">evoluir o shape?</span>
+        </h2>
+        <p class="text-gray-400 text-lg leading-relaxed">
+          Comer no "olhômetro", cortar carboidratos sem critério ou treinar pesado sem o combustível certo só vai te deixar cansado e sem volume muscular. O erro está na falta de precisão matemática.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+        <div class="reveal bg-landeiro-card p-10 rounded-xl border border-white/5 group hover:border-landeiro-brand/30 transition-all">
+          <div class="w-12 h-12 rounded-lg bg-landeiro-brand/10 text-landeiro-brand flex items-center justify-center mb-6">
+            <i data-lucide="flame" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold uppercase mb-4">Estagnação e Platô</h3>
+          <p class="text-gray-400">Você treina pesado, mas o peso não muda e a definição sumiu. Seu corpo se acostumou com o erro e travou o metabolismo.</p>
+        </div>
+
+        <div class="reveal bg-landeiro-card p-10 rounded-xl border border-white/5 group hover:border-landeiro-brand/30 transition-all">
+          <div class="w-12 h-12 rounded-lg bg-landeiro-brand/10 text-landeiro-brand flex items-center justify-center mb-6">
+            <i data-lucide="gauge" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold uppercase mb-4">Falta de Energia Crônica</h3>
+          <p class="text-gray-400">Chegar na academia sem força para progredir carga. Errar a quantidade de nutrientes destrói o rendimento e a densidade dos músculos.</p>
+        </div>
+
+        <div class="reveal bg-landeiro-card p-10 rounded-xl border border-white/5 group hover:border-landeiro-brand/30 transition-all">
+          <div class="w-12 h-12 rounded-lg bg-landeiro-brand/10 text-landeiro-brand flex items-center justify-center mb-6">
+            <i data-lucide="ban" class="w-6 h-6"></i>
+          </div>
+          <h3 class="text-xl font-bold uppercase mb-4">Dietas Insuportáveis</h3>
+          <p class="text-gray-400">Restrições extremas que você só aguenta por duas semanas. Sem aderência, o rebote vem rápido e leva embora os seus ganhos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 px-6 max-w-6xl mx-auto">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+      
+      <div class="reveal order-2 md:order-1 bg-gradient-to-br from-landeiro-card to-landeiro-bg p-12 rounded-2xl border border-white/10 relative overflow-hidden">
+        <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-landeiro-brand/5 rounded-full blur-3xl"></div>
+        <h4 class="text-2xl font-extrabold uppercase mb-6 text-landeiro-brand">Consultoria Landeiro</h4>
+        <ul class="space-y-6">
+          <li class="flex items-start gap-4">
+            <div class="mt-1 bg-landeiro-brand rounded-full p-1"><i data-lucide="check" class="w-4 h-4 text-landeiro-bg"></i></div>
+            <p class="text-gray-300"><strong>Alinhamento com a Rotina:</strong> Uma estratégia que se adapta ao seu dia a dia, garantindo constância máxima no plano.</p>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="mt-1 bg-landeiro-brand rounded-full p-1"><i data-lucide="check" class="w-4 h-4 text-landeiro-bg"></i></div>
+            <p class="text-gray-300"><strong>Foco em Performance:</strong> Nutrição de alto padrão calculada milimetricamente para aumentar sua força, foco e recuperação muscular.</p>
+          </li>
+          <li class="flex items-start gap-4">
+            <div class="mt-1 bg-landeiro-brand rounded-full p-1"><i data-lucide="check" class="w-4 h-4 text-landeiro-bg"></i></div>
+            <p class="text-gray-300"><strong>Suporte de Elite:</strong> Direcionamento claro (Presencial & Online) focado em monitorar sua evolução e fazer ajustes precisos.</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="order-1 md:order-2 space-y-8">
+        <div class="reveal">
+          <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight mb-6">
+            Estratégia séria para <span class="text-gradient">quem quer evoluir.</span>
+          </h2>
+          <p class="text-gray-400 text-lg leading-relaxed">
+            Seja para construir massa magra, queimar gordura profunda ou otimizar a sua saúde de forma geral, o processo precisa ser estratégico. Eu crio o planejamento nutricional definitivo para colocar seu corpo em constante evolução.
+          </p>
+        </div>
+        
+        <div class="reveal flex gap-6 items-start">
+          <div class="w-14 h-14 rounded-full bg-landeiro-brand/10 text-landeiro-brand flex items-center justify-center shrink-0">
+            <i data-lucide="trophy" class="w-6 h-6"></i>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold uppercase mb-2">Resultados Sólidos</h3>
+            <p class="text-gray-400 text-sm sm:text-base">Esqueça o efeito sanfona. Conquiste uma mudança estética de verdade mantendo a saúde e a energia no topo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-32 px-6 bg-gradient-to-b from-[#0c0d0e] to-landeiro-bg text-center border-t border-white/5">
+    <div class="reveal max-w-4xl mx-auto">
+      <h2 class="text-4xl sm:text-6xl font-extrabold uppercase tracking-tighter mb-8 leading-tight">
+        Chega de adiar. <span class="text-landeiro-brand">Inicie sua mudança hoje.</span>
+      </h2>
+      <p class="text-gray-400 text-lg sm:text-xl mb-12 leading-relaxed">
+        Clique no botão abaixo para falar comigo no WhatsApp, tirar suas dúvidas e dar o primeiro passo em direção ao melhor shape da sua vida.
+      </p>
+
+      <div class="flex flex-col items-center gap-6">
+        <a href="https://api.whatsapp.com/send/?phone=5571999913328&text=Ol%C3%A1,%20quero%20saber%20mais%20%20sobre%20a%20consulta" target="_blank" class="inline-flex items-center gap-4 bg-landeiro-brand hover:bg-landeiro-brandHover text-landeiro-bg font-bold uppercase text-sm sm:text-lg tracking-widest px-12 py-6 rounded shadow-2xl shadow-landeiro-brand/30 transition-all duration-300 transform hover:-translate-y-1">
+          <i data-lucide="message-circle" class="w-6 h-6"></i> Agendar Minha Consulta no WhatsApp
+        </a>
+        <div class="flex items-center gap-2 text-landeiro-brand text-xs uppercase tracking-widest font-bold">
+          <span class="w-2 h-2 bg-landeiro-brand rounded-full animate-ping"></span>
+          Vagas Disponíveis — Presencial & Online Mundo
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-12 text-center text-xs text-gray-600 border-t border-white/5">
+    <p>&copy; 2026 Felipe Landeiro | Consultoria Nutricional Avançada</p>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { 
+        if(e.isIntersecting) { 
+          e.target.classList.add('active'); 
+          observer.unobserve(e.target); 
+        } 
+      });
+    }, { threshold: 0.1 });
+    
+    reveals.forEach(r => observer.observe(r));
+  </script>
+</body>
+</html>
